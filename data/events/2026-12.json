@@ -30,5 +30,74 @@
       "city": "Catania",
       "name": "Paradigma"
     }
+  },
+  {
+    "area": "citta",
+    "cancelled": false,
+    "categories": [
+      "cultura",
+      "sociale"
+    ],
+    "communityId": "wikimediani-in-sicilia",
+    "end": "2026-12-19T13:00:00+01:00",
+    "id": "manual:wikimediani-in-sicilia:premiazione-wiki-loves-monument:2026-12-19",
+    "language": "Italiano",
+    "online": false,
+    "price": {
+      "currency": "EUR",
+      "type": "free"
+    },
+    "slug": "premiazione-wiki-loves-monument",
+    "source": {
+      "fetchedAt": "2026-12-11T20:59:34.937Z",
+      "ref": "https://it.wikipedia.org/wiki/Wikipedia:Raduni/Raduni_in_Sicilia_2026#Premiazione_Wiki_Loves_Monuments,_19_dicembre,_Catania",
+      "type": "manual"
+    },
+    "start": "2026-12-19T10:30:00+01:00",
+    "title": "Premiazione Wiki Loves Monument",
+    "url": "https://it.wikipedia.org/wiki/Wikipedia:Raduni/Raduni_in_Sicilia_2026#Premiazione_Wiki_Loves_Monuments,_19_dicembre,_Catania",
+    "venue": {
+      "address": "Via Biblioteca 13, Catania",
+      "geo": {
+        "lat": 37.5046297,
+        "lon": 15.079546
+      },
+      "name": "Refettorio Piccolo, Biblioteca Ursino-Recupero, Monastero dei Benedettini"
+    }
+  },
+  {
+    "area": "citta",
+    "cancelled": false,
+    "categories": [
+      "tech"
+    ],
+    "communityId": "gdg-catania",
+    "description": "Natale significa solo una cosa: XMASYNC del GDG Catania.\n\nAnche quest'anno a ridosso delle feste vogliamo invitarvi a un aperitivo natalizio per brindare assieme, scambiarsi gli auguri e rafforzare il legame della nostra community sempre più grande 🫂\n\nUn'occasione per rivedersi dopo il successo della DevFest 2026 e continuare a divertirsi e fare network tra giochi, gadget e buona compagnia!\n\n ⛔️ Vietato l'ingresso a chi non ha un cappello di natale trash e il biglietto... ma soprattutto a chi viene senza cappello 🤶",
+    "end": "2026-12-19T20:30:00+01:00",
+    "id": "bevy:137908",
+    "language": "Italiano",
+    "online": false,
+    "price": {
+      "currency": "EUR",
+      "type": "free"
+    },
+    "slug": "xmasync-2026-un-brindisi-col-gdg",
+    "source": {
+      "fetchedAt": "2026-12-11T20:59:34.937Z",
+      "ref": "https://gdg.community.dev/events/details/google-gdg-catania-presents-xmasync-2026-un-brindisi-col-gdg/",
+      "type": "bevy"
+    },
+    "start": "2026-12-19T17:30:00+01:00",
+    "title": "XMASYNC 2026 - Un brindisi col GDG!",
+    "url": "https://gdg.community.dev/events/details/google-gdg-catania-presents-xmasync-2026-un-brindisi-col-gdg/",
+    "venue": {
+      "address": "Via Antonino di Sangiuliano 197",
+      "city": "Catania",
+      "geo": {
+        "lat": 37.50498,
+        "lon": 15.0895881
+      },
+      "name": "CreationDose Srl"
+    }
   }
 ]
