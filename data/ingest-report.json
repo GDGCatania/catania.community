@@ -1,5 +1,5 @@
 {
-  "lastChangeAt": "2026-12-14T21:02:13.178Z",
+  "lastChangeAt": "2026-12-16T15:27:24.279Z",
   "preservedFromFailedSources": 0,
   "sources": [
     {
@@ -60,7 +60,7 @@
     },
     {
       "community": "openstreetmap-catania",
-      "events": 0,
+      "events": 3,
       "ok": true,
       "skipped": 0,
       "type": "ics"
@@ -108,5 +108,5 @@
       "type": "manual"
     }
   ],
-  "totalEvents": 101
+  "totalEvents": 104
 }

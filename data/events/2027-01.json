@@ -1,0 +1,33 @@
+[
+  {
+    "area": "citta",
+    "cancelled": false,
+    "categories": [
+      "tech",
+      "sociale"
+    ],
+    "communityId": "openstreetmap-catania",
+    "description": "Tu, noi, un caffè, e il pulsante \"modifica\": ecco il 7° appuntamento dei volontari di Wikipedia a Catania. Il principio è semplicissimo: ci vediamo in un posto tranquillo, portiamo i nostri propri laptop, e ci mettiamo su Wikipedia (ma anche Commons, Wikidata, OSM...) a fare delle modifiche.\n\nCon o senza un tema particolare in base all'evento, e con l'aiuto di Wikipediani esperti, potrai apportare i tuoi primi miglioramenti sull'enciclopedia o continuare a lavorare sul tuo argomento preferito.\n\nAll'occasione di questo primo evento dell'anno 2027 celebreremo anche, come di tradizione il 15 gennaio, il compleanno di Wikipedia (15 gennaio 2001, 26 anni). Ci sarà della torta, non mancare!\n\n📅Quando: venerdí 15 gennaio dalle 19:00 alle 22:00\n\n📍Dove: spazio di coworking B2 Hub, Via Consolazione, 66, 95125 Catania\n\n🚌Come arrivare in mezzi: stazione metro Borgo a circa 10min a piedi.\n\n💻Cosa portare: il tuo laptop o tablet (e magari anche delle tue foto che vuoi caricare su Commons)\n\nSpese: evento gratuito e aperto a tutti, con piccolo rinfresco incluso offerto da Wikimedia Italia\nEvent Website: https://it.wikipedia.org/wiki/Wikipedia:Raduni/Raduni_in_Sicilia_2027",
+    "end": "2027-01-15T22:00:00+01:00",
+    "id": "ics:osmcal-5728",
+    "language": "Italiano",
+    "online": false,
+    "price": {
+      "currency": "EUR",
+      "type": "free"
+    },
+    "slug": "modifichiamo-wiki-e-osm-insieme-catania-15-gennaio",
+    "source": {
+      "fetchedAt": "2026-12-16T15:27:24.279Z",
+      "ref": "https://osmcal.org/events.ics?in=IT",
+      "type": "ics"
+    },
+    "start": "2027-01-15T19:00:00+01:00",
+    "title": "Modifichiamo Wiki e OSM insieme! - Catania, 15 gennaio",
+    "url": "https://osmcal.org/events.ics?in=IT",
+    "venue": {
+      "address": "66, Via Consolazione, Borgo-Sanzio, Catania, Sicily, Italy",
+      "name": "B2 Hub"
+    }
+  }
+]

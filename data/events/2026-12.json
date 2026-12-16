@@ -35,6 +35,40 @@
     "area": "citta",
     "cancelled": false,
     "categories": [
+      "tech",
+      "sociale"
+    ],
+    "communityId": "openstreetmap-catania",
+    "description": "Quale migliore occasione della Premiazione dell'edizione siciliana del concorso Wiki Loves Monuments 2026 per continuare a mappare la Biblioteca Ursino-Recupero.\n\n📅Quando= Sabato 19 dicembre 2026, ore 10:30\n\n📍Dove= Refettorio Piccolo, Biblioteca Ursino-Recupero, Monastero dei Benedettini, Via Biblioteca 13, Catania (CT)\n\nIngresso gratuito senza iscrizione necessaria, con annesso rinfresco\n\nPer qualsiasi domanda sull'evento non esitare a contattare GiovanniPen.\nEvent Website: https://www.wikimedia.it/wiki-loves-monuments/concorsi-locali/sicilia",
+    "id": "ics:osmcal-5726",
+    "language": "Italiano",
+    "online": false,
+    "price": {
+      "currency": "EUR",
+      "type": "free"
+    },
+    "slug": "premiazione-wiki-loves-monuments-19-dicembre-catania",
+    "source": {
+      "fetchedAt": "2026-12-16T15:27:24.279Z",
+      "ref": "https://osmcal.org/events.ics?in=IT",
+      "type": "ics"
+    },
+    "start": "2026-12-19T10:30:00+01:00",
+    "title": "Premiazione Wiki Loves Monuments, 19 dicembre, Catania",
+    "url": "https://osmcal.org/events.ics?in=IT",
+    "venue": {
+      "address": "Via Biblioteca, Centro storico, Catania, Sicily, Italy",
+      "geo": {
+        "lat": 37.5049304,
+        "lon": 15.0793903
+      },
+      "name": "Biblioteca Ursino-Recupero"
+    }
+  },
+  {
+    "area": "citta",
+    "cancelled": false,
+    "categories": [
       "cultura",
       "sociale"
     ],
@@ -99,6 +133,40 @@
         "lon": 15.0895881
       },
       "name": "CreationDose Srl"
+    }
+  },
+  {
+    "area": "citta",
+    "cancelled": false,
+    "categories": [
+      "tech",
+      "sociale"
+    ],
+    "communityId": "openstreetmap-catania",
+    "description": "Per accogliere le nuove persone che hanno raggiunto il gruppo dei wikimediani in Sicilia, per conoscere di presenza i siciliani fuori sede e per discutere dei progetti in corso, vi invitiamo a una nuova wikibirrata natalizia a Catania!\n\n📍Dove: Mosaik (via Musumeci 60, 95129 Catania CT)\n\n📅Quando: martedì 29 dicembre, dalle 19:00 in poi\n\nQuesto evento è aperto a tutte le persone che fanno parte del gruppo o sono interessate a saperne di più su Wikipedia e OpenStreetMap come diventare volontario. Non esitare a partecipare, anche se non vi siete ancora avvicinati a uno dei nostri eventi! \nIscrizione gradita qui sotto.\nEvent Website: https://it.wikipedia.org/wiki/Wikipedia:Raduni/Raduni_in_Sicilia_2026",
+    "id": "ics:osmcal-5727",
+    "language": "Italiano",
+    "online": false,
+    "price": {
+      "currency": "EUR",
+      "type": "free"
+    },
+    "slug": "wikibirrata-a-catania-29-dicembre",
+    "source": {
+      "fetchedAt": "2026-12-16T15:27:24.279Z",
+      "ref": "https://osmcal.org/events.ics?in=IT",
+      "type": "ics"
+    },
+    "start": "2026-12-29T19:00:00+01:00",
+    "title": "Wikibirrata a Catania, 29 dicembre",
+    "url": "https://osmcal.org/events.ics?in=IT",
+    "venue": {
+      "address": "58, Via Musumeci, Centro storico, Catania, Sicily, Italy",
+      "geo": {
+        "lat": 37.5103487,
+        "lon": 15.0909461
+      },
+      "name": "Mosaik"
     }
   }
 ]
