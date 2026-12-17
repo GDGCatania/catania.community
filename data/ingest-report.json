@@ -1,5 +1,5 @@
 {
-  "lastChangeAt": "2026-12-16T15:27:24.279Z",
+  "lastChangeAt": "2026-12-17T11:01:09.682Z",
   "preservedFromFailedSources": 0,
   "sources": [
     {
@@ -18,7 +18,7 @@
     },
     {
       "community": "flutter-catania",
-      "events": 0,
+      "events": 1,
       "ok": true,
       "skipped": 0,
       "type": "jsonld"
@@ -108,5 +108,5 @@
       "type": "manual"
     }
   ],
-  "totalEvents": 104
+  "totalEvents": 105
 }

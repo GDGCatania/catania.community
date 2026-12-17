@@ -139,6 +139,33 @@
     "area": "citta",
     "cancelled": false,
     "categories": [
+      "tech"
+    ],
+    "communityId": "flutter-catania",
+    "coverImage": "https://secure-content.meetupstatic.com/images/classic-events/537608983/676x676.jpg",
+    "description": "Natale significa solo una cosa: XMASYNC!\nAnche quest'anno a ridosso delle feste vogliamo invitarvi a un aperitivo natalizio per brindare assieme…",
+    "end": "2026-12-19T20:30:00+01:00",
+    "id": "jsonld:meetup:317850326",
+    "language": "Italiano",
+    "online": false,
+    "price": {
+      "currency": "EUR",
+      "type": "free"
+    },
+    "slug": "xmasync-2026",
+    "source": {
+      "fetchedAt": "2026-12-17T11:01:09.682Z",
+      "ref": "https://www.meetup.com/meetup-group-poliomfw/events/317850326/",
+      "type": "jsonld"
+    },
+    "start": "2026-12-19T17:30:00+01:00",
+    "title": "XMASYNC 2026",
+    "url": "https://www.meetup.com/meetup-group-poliomfw/events/317850326/"
+  },
+  {
+    "area": "citta",
+    "cancelled": false,
+    "categories": [
       "tech",
       "sociale"
     ],
